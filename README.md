@@ -2,5 +2,5 @@
 # Datos del estudiante:
 **Moreno Dahiana**
 **Carrera: Tecnicatura Superior en Preceptor**
-**Turno: Mañana**
-**Fecha: 10-12-26**
+**Cohorte/Turno: Mañana 2025**
+**Fecha: 10/12/26**
